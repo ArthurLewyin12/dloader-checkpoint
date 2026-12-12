@@ -1,0 +1,53 @@
+[
+  {
+    "legacyId": 100,
+    "customerId": 1,
+    "status": "paid",
+    "orderedAt": "2026-06-01T10:00:00.000Z",
+    "items": [
+      {
+        "productId": 10,
+        "name": "Keyboard",
+        "quantity": 1,
+        "unitPriceCents": 2500
+      },
+      {
+        "productId": 11,
+        "name": "Mouse",
+        "quantity": 2,
+        "unitPriceCents": 1250
+      }
+    ],
+    "totalCents": 5000
+  },
+  {
+    "legacyId": 101,
+    "customerId": 1,
+    "status": "shipped",
+    "orderedAt": "2026-07-12T16:30:00.000Z",
+    "items": [
+      {
+        "productId": 12,
+        "name": "Screen",
+        "quantity": 1,
+        "unitPriceCents": 17500
+      }
+    ],
+    "totalCents": 17500
+  },
+  {
+    "legacyId": 102,
+    "customerId": 2,
+    "status": "pending",
+    "orderedAt": "2026-08-20T08:05:00.000Z",
+    "items": [
+      {
+        "productId": 11,
+        "name": "Mouse",
+        "quantity": 3,
+        "unitPriceCents": 1250
+      }
+    ],
+    "totalCents": 3750
+  }
+]

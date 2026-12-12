@@ -1,0 +1,15 @@
+[
+  {
+    "legacyId": 1,
+    "fullName": "Awa Kone",
+    "email": "awa.kone@mail.com",
+    "city": "Abidjan",
+    "createdAt": "2026-03-02T09:15:00.000Z"
+  },
+  {
+    "legacyId": 2,
+    "fullName": "Koffi Yao",
+    "email": "koffi.yao@mail.com",
+    "createdAt": "2026-05-18T14:40:00.000Z"
+  }
+]

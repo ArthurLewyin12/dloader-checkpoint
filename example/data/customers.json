@@ -1,0 +1,4 @@
+[
+  { "ID": 1, "FULL_NAME": "  Awa Kone ", "EMAIL": "Awa.Kone@Mail.com", "CITY": "Abidjan", "CREATED_AT": "2026-03-02 09:15:00" },
+  { "ID": 2, "FULL_NAME": "Koffi Yao", "EMAIL": "koffi.yao@mail.com", "CITY": null, "CREATED_AT": "2026-05-18 14:40:00" }
+]

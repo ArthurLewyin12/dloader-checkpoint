@@ -1,0 +1,17 @@
+[
+  {
+    "legacyId": 10,
+    "name": "Keyboard",
+    "priceCents": 2500
+  },
+  {
+    "legacyId": 11,
+    "name": "Mouse",
+    "priceCents": 1250
+  },
+  {
+    "legacyId": 12,
+    "name": "Screen",
+    "priceCents": 18000
+  }
+]

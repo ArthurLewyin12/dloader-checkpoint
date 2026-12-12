@@ -1,0 +1,5 @@
+[
+  { "ID": 10, "NAME": "Keyboard", "PRICE": "25.00" },
+  { "ID": 11, "NAME": "Mouse", "PRICE": "12.50" },
+  { "ID": 12, "NAME": "Screen", "PRICE": "180.00" }
+]
